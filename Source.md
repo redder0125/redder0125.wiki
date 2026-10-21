@@ -1,6 +1,6 @@
 used sources link, for my profile.
 
-# images
+# static
 
 ## profile icon
 by me ;)
@@ -9,3 +9,5 @@ by me ;)
 
 - [shields](https://shields.io/)
 - [awesome-badges](https://github.com/envoy1084/awesome-badges)
+
+# dynamic
