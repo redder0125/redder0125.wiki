@@ -1,1 +1,0 @@
-&copy; 2026 [Redder0125](https://github.com/redder0125)
